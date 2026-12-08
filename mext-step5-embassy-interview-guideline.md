@@ -8,23 +8,23 @@
 
 ## အပိုင်း (၁) — အင်တာဗျူး ဖွဲ့စည်းပုံ၊ အကဲဖြတ်စံနှုန်းနှင့် အချိန်စီးဆင်းပုံ
 
-### 1.1 အင်တာဗျူး ဘုတ်အဖွဲ့ဝင်များ (Panel Structure)
+### 1.1 အင်တာဗျူး ဘုတ်အဖွဲ့ဝင်များ
 ဂျပန်သံရုံးရဲ့ အင်တာဗျူးဘုတ်အဖွဲ့ကို ပုံမှန်အားဖြင့် လူ **(၃) ဦးမှ (၅) ဦးအထိ** ဖွဲ့စည်းထားလေ့ရှိပြီး အောက်ပါအဖွဲ့ဝင်တွေ ပါဝင်ပါတယ်—
 
 1. **ဂျပန်သံရုံးအရာရှိ:** လျှောက်ထားသူရဲ့ ကိုယ်ရေးအချက်အလက်၊ စိတ်ဓာတ်ကြံ့ခိုင်မှု၊ ဂျပန်နိုင်ငံအပေါ် စိတ်ဝင်စားမှုနဲ့ နှစ်နိုင်ငံကြား သံတမန်ရေးရာ တံတားတစ်စင်း ဖြစ်လာနိုင်ခြေတို့ကို အဓိက စစ်ဆေးပါတယ်။
 2. **ဒေသခံပညာရေးကိုယ်စားလှယ်:** ဂျပန်နိုင်ငံမှာ နေထိုင်မှုစနစ်၊ တက္ကသိုလ်ရွေးချယ်မှုနဲ့ ပါမောက္ခရွေးချယ်မှု စတဲ့ လက်တွေ့ကျတဲ့ အခြေအနေတွေကို မေးမြန်းပါတယ်။
 3. **နည်းပညာ / အထူးပြုဘာသာရပ်ဆိုင်ရာ ပါမောက္ခ:** လျှောက်ထားသူရဲ့ Research Proposal ဖြစ်မြောက်နိုင်စွမ်း *(Feasibility)* နဲ့ နည်းပညာပိုင်း ခိုင်မာမှုကို အဓိက တိုက်ခိုက်စစ်ဆေးမယ့်သူ ဖြစ်ပါတယ်။ *(မှတ်ချက် — ကိုယ်နဲ့ အထူးပြုဘာသာရပ် အတိအကျတူတဲ့သူ မဟုတ်ဘဲ အင်ဂျင်နီယာ သို့မဟုတ် လူမှုသိပ္ပံ စတဲ့ Broad Field ပညာရှင် ဖြစ်နိုင်ပါတယ်။)*
 
-### 1.2 အကဲဖြတ်မှု၏ အဓိက ရည်ရွယ်ချက် (Holistic Vibe Check)
+### 1.2 အကဲဖြတ်မှု၏ အဓိက ရည်ရွယ်ချက်
 အင်တာဗျူးဆိုတာ စာရွက်ပေါ်က အမှတ်တွေကို ထပ်စစ်တဲ့နေရာ မဟုတ်ပါဘူး—စာရွက်နောက်ကွယ်က လူအစစ်ကို အကဲဖြတ်တဲ့ **Vibe Check** ဖြစ်ပါတယ်။
 
-* **Above the Surface (အပေါ်ယံ စစ်ဆေးချက်များ):** ကျောင်းအမှတ်တွေ၊ သုတေသနအစီအစဉ်နဲ့ ဂျပန်နိုင်ငံကို ရွေးချယ်ရတဲ့ အဓိကအကြောင်းရင်းတွေကို စစ်ဆေးခြင်း။
-* **Below the Surface (အတွင်းစိတ် အရည်အသွေး စစ်ဆေးချက်များ):**
+* **Above the Surface:** ကျောင်းအမှတ်တွေ၊ သုတေသနအစီအစဉ်နဲ့ ဂျပန်နိုင်ငံကို ရွေးချယ်ရတဲ့ အဓိကအကြောင်းရင်းတွေကို စစ်ဆေးခြင်း။
+* **Below the Surface:**
   * **Adaptability:** ယဉ်ကျေးမှုမတူညီမှု *(Culture Shock)* နဲ့ တစ်ကိုယ်တည်း အထီးကျန်မှုတွေကို ခံနိုင်ရည် ရှိ၊ မရှိ။
   * **Diplomacy:** ဂျပန်နိုင်ငံနဲ့ မိခင်နိုင်ငံကြား ရေရှည်တံတားထိုးနိုင်မယ့် အနာဂတ်ခေါင်းဆောင်တစ်ဦး ဖြစ်နိုင်၊ မဖြစ်နိုင်။
   * **Humility, Confidence & Teachability:** ဂျပန်ပါမောက္ခတွေရဲ့ တင်းကျပ်တဲ့ သုတေသနစနစ်အောက်မှာ ကိုယ့်သဘောထားတစ်ခုတည်း တင်းခံမနေဘဲ သင်ယူလိုစိတ် အပြည့်ရှိ၊ မရှိ။
 
-### 1.3 မိနစ်အလိုက် အင်တာဗျူး စီးဆင်းပုံ (Minute-by-Minute Vibe Check)
+### 1.3 မိနစ်အလိုက် အင်တာဗျူး မေးပုံ
 အင်တာဗျူးတစ်ခုလုံးဟာ ပုံမှန်အားဖြင့် **၁၀ မိနစ်မှ မိနစ် ၂၀ ခန့်အထိ** သာ ကြာမြင့်လေ့ရှိပြီး အောက်ပါ အပိုင်း (၅) ပိုင်းနဲ့ စနစ်တကျ လည်ပတ်ပါတယ်—
 
 | အပိုင်း | အချိန်အပိုင်းအခြား | ဆွေးနွေးမည့် အဓိက အကြောင်းအရာ |
@@ -42,10 +42,10 @@
 အင်တာဗျူး မစတင်မီနဲ့ ပိတ်သိမ်းချိန်တွေမှာ ဂျပန်တို့ရဲ့ ယဉ်ကျေးမှုလောကဝတ် *(Formal Japanese Etiquette)* ကို သေချာအသုံးပြုပါ။
 
 ### 2.1 အင်တာဗျူး စတင်ချိန်နှင့် ပိတ်သိမ်းချိန် နှုတ်ခွန်းဆက်ပုံ
-* **Entering & Start (အင်တာဗျူး စတင်ချိန်):**
+* **အင်တာဗျူး စတင်ချိန်:**
   အင်တာဗျူးခန်း *(သို့မဟုတ် Zoom Meeting)* ထဲ ဝင်လာတဲ့အခါ ကင်မရာကို ကြည့်ပြီး တစ်ချက် ဦးညွှတ်ပါ။ ပြီးရင် အပြုံးလေးနဲ့ အောက်ပါအတိုင်း နှုတ်ဆက်ပါ—
   > **"Konnichiwa. Hajimemashite. [Your Name] to moshimasu. Yoroshiku onegaishimasu."**
-* **Ending & Leaving (အင်တာဗျူး ပြီးဆုံးချိန်):**
+* **အင်တာဗျူး ပြီးဆုံးချိန်:**
   အင်တာဗျူးသူတွေဘက်က မေးခွန်းမေးလို့ ပြီးပြီလို့ ပြောလာတဲ့အခါ အချိန်ပေးတဲ့အတွက် ကျေးဇူးတင်ကြောင်း ပြောပြီး တစ်ချက်ပြန်ဦးညွှတ်ကာ အောက်ပါအတိုင်း နှုတ်ဆက်ထွက်ခွာပါ—
   > **"Domo arigatou gozaimasu. Shitsurei shimasu."**
 
@@ -56,29 +56,29 @@
 
 ---
 
-## အပိုင်း (၃) — နည်းပညာပိုင်းဆိုင်ရာ ခုခံဖြေရှင်းနည်း ရွှေစည်းကမ်း (၃) ချက်
+## အပိုင်း (၃) — နည်းပညာပိုင်းဆိုင်ရာ ခုခံဖြေရှင်းနည်းစည်းကမ်း (၃) ချက်
 
-နည်းပညာပိုင်းဆိုင်ရာ မေးခွန်းတွေကို ဖြေဆိုတဲ့အခါ အောက်ပါ ရွှေစည်းကမ်း (၃) ချက်ကို မဖြစ်မနေ လိုက်နာပါ။
+နည်းပညာပိုင်းဆိုင်ရာ မေးခွန်းတွေကို ဖြေဆိုတဲ့အခါ အောက်ပါ စည်းကမ်း (၃) ချက်ကို မဖြစ်မနေ လိုက်နာပါ။
 
 ### 3.1 The "5-Year-Old Child" Rule
-အင်တာဗျူးဘုတ်အဖွဲ့ထဲက အရာရှိတိုင်းဟာ ကိုယ့်နယ်ပယ်ရဲ့ နည်းပညာစကားလုံးတွေကို နားလည်မှာ မဟုတ်ပါဘူး။ ဒါကြောင့် ရှုပ်ထွေးတဲ့ Algorithm တွေနဲ့ Hardware/Software stacks တွေကို ရိုးရှင်းတဲ့ စကားလုံးတွေနဲ့ပဲ ရှင်းပြပါ *(ဥပမာ — စိုက်ပျိုးရေးဒရုန်းသုံး ပိုးမွှားရောဂါ အလိုအလျောက် ထောက်လှမ်းရေး သုတေသနတစ်ခုကို ရှင်းပြတဲ့အခါ)*—
+အင်တာဗျူးဘုတ်အဖွဲ့ထဲက အရာရှိတိုင်းဟာ ကိုယ့်နယ်ပယ်ရဲ့ နည်းပညာစကားလုံးတွေကို နားလည်မှာ မဟုတ်ပါဘူး။ ဒါကြောင့် ရှုပ်ထွေးတဲ့ Algorithm တွေနဲ့ Hardware/Software stacks တွေကို ရိုးရှင်းတဲ့ စကားလုံးတွေနဲ့ပဲ ရှင်းပြပါ *(ဥပမာ — စိုက်ပျိုးရေးအရ ဒရုန်းသုံးပြီး ပိုးမွှားရောဂါ အလိုအလျောက် ထောက်လှမ်းရေး သုတေသနတစ်ခုကို ရှင်းပြတဲ့အခါ)*—
 
-* **Don't (ရှောင်ရန်):** *"ကျွန်တော်က Edge-computing multispectral imagery ကို သုံးပြီး Attention-gated Convolutional Neural Networks (CNNs) နဲ့ real-time detection matrices တွေ ထုတ်လုပ်သွားမှာ ဖြစ်ပါတယ်။"*
-* **Do (ဆောင်ရန်):** *"ကျွန်တော် ဖန်တီးမယ့် စနစ်က လယ်ကွင်းပေါ်ကနေ ပျံသန်းပြီး ကင်မရာနဲ့ ဓာတ်ပုံရိုက်ယူကာ သီးနှံတွေမှာ ဖြစ်တတ်တဲ့ ပိုးမွှားရောဂါတွေကို ကွန်ပျူတာဆော့ဖ်ဝဲလ်ကနေ အလိုအလျောက် ခွဲခြားဖော်ထုတ်ပေးမယ့် စမတ်ဒရုန်းစနစ် ဖြစ်ပါတယ်ခင်ဗျာ။"*
+* **Don't:** *"ကျွန်တော်က Edge-computing multispectral imagery ကို သုံးပြီး Attention-gated Convolutional Neural Networks (CNNs) နဲ့ real-time detection matrices တွေ ထုတ်လုပ်သွားမှာ ဖြစ်ပါတယ်။"*
+* **Do:** *"ကျွန်တော် ဖန်တီးမယ့် စနစ်က လယ်ကွင်းပေါ်ကနေ ပျံသန်းပြီး ကင်မရာနဲ့ ဓာတ်ပုံရိုက်ယူကာ သီးနှံတွေမှာ ဖြစ်တတ်တဲ့ ပိုးမွှားရောဂါတွေကို ကွန်ပျူတာဆော့ဖ်ဝဲလ်ကနေ အလိုအလျောက် ခွဲခြားဖော်ထုတ်ပေးမယ့် စမတ်ဒရုန်းစနစ် ဖြစ်ပါတယ်ခင်ဗျာ။"*
 
-### 3.2 "Humility Pivot" — နှိမ့်ချစွာ တုံ့ပြန်ဖြေရှင်းခြင်း
+### 3.2 နှိမ့်ချစွာ တုံ့ပြန်ဖြေရှင်းခြင်း
 နည်းပညာပိုင်းဆိုင်ရာ ပါမောက္ခကြီးတွေက ကိုယ့်သုတေသနရဲ့ အကန့်အသတ် *(Limitations)* သို့မဟုတ် ဖြစ်မြောက်နိုင်စွမ်း နည်းပါးမှုကို ထောက်ပြတိုက်ခိုက်လာရင် **ဒေါသထွက်တာ၊ ခံငြင်းတာ လုံးဝ မလုပ်ပါနဲ့**။ အဲဒီအစား ကိုယ်ဟာ သင်ယူလွယ်သူ *(Teachable)* ဖြစ်ကြောင်း အောက်ပါအတိုင်း ဖြေဆိုပါ—
 
 > *"ဆရာကြီး ထောက်ပြတာ တကယ်ကို ကျိုးကြောင်းဆီလျော်ပြီး မှန်ကန်ပါတယ်ခင်ဗျာ။ ကျွန်တော့်ရဲ့ ဘွဲ့ကြိုတန်းတုန်းက လက်တွေ့ပရောဂျက်တွေ လုပ်ဆောင်ရာမှာလည်း ဒီလို hardware/software ကန့်သတ်ချက်မျိုးတွေ ကြုံခဲ့ရဖူးပါတယ်။ ဒါကြောင့်မို့လို့လည်း ကျွန်တော် တင်ပြထားတဲ့ သုတေသနအဆိုပြုလွှာရဲ့ Year 1 (ပထမနှစ်) မှာတော့ အခြေခံအကျဆုံး Milestone တွေကို အရင်ဆုံး အာရုံစိုက်တည်ဆောက်ပြီး၊ ဒုတိယနှစ်ရောက်မှသာ ဆရာကြီး လမ်းညွှန်ပြသတဲ့အတိုင်း ပိုမိုခေတ်မီတဲ့ optimization နည်းစနစ်တွေကို ဂျပန်နိုင်ငံရဲ့ အဆင့်မြင့် Labs တွေက နည်းပညာတွေအကူအညီနဲ့ စနစ်တကျ အဆင့်မြှင့်တင်သွားဖို့ စီစဉ်ထားပါတယ်ခင်ဗျာ။"*
 
 ### 3.3 "Simulation vs. Real-World Feasibility" Defense
-အင်ဂျင်နီယာနဲ့ အသုံးချသိပ္ပံ သုတေသနတွေမှာ အင်တာဗျူးသူတွေ မကြာခဏ ထောက်ပြတတ်တဲ့ အချက်က **"မင်းရဲ့ သုတေသနက Simulation အဆင့်မှာပဲ အဆင်ပြေပြီး လက်တွေ့မြေပြင်မှာ တကယ်အလုပ်လုပ်နိုင်ပါ့မလား"** ဆိုတာပါ။
+အင်ဂျင်နီယာနဲ့ သုတေသနတွေမှာ အင်တာဗျူးသူတွေ မကြာခဏ ထောက်ပြတတ်တဲ့ အချက်က **"မင်းရဲ့ သုတေသနက Simulation အဆင့်မှာပဲ အဆင်ပြေပြီး လက်တွေ့မြေပြင်မှာ တကယ်အလုပ်လုပ်နိုင်ပါ့မလား"** ဆိုတာပါ။
 
 * **Defense ဗျူဟာ:** လက်တွေ့မြေပြင်မှာ ကြုံရနိုင်တဲ့ Noise တွေ၊ Power supply ကန့်သတ်ချက်တွေနဲ့ Sensor error တွေကို သုတေသနအဆင့်ဆင့်မှာ ထည့်သွင်းစဉ်းစားထားကြောင်း သိပ္ပံနည်းကျ အသိအမှတ်ပြုပါ။ ပြီးရင် ကိုယ့်ရဲ့ သုတေသနအစီအစဉ်ထဲမှာ On-Device local processing နည်းစနစ်တွေကို အဆင့်လိုက် သတ်မှတ်ထားပုံနဲ့ အဆင့်မြင့် ဂျပန်ဓာတ်ခွဲခန်းရှိ စမ်းသပ်ကိရိယာတွေနဲ့ ဘယ်လိုစိစစ်သွားမလဲဆိုတဲ့ Feasibility ကို တိတိကျကျ ချပြဆွေးနွေးပါ။
 
 ---
 
-## အပိုင်း (၄) — အင်တာဗျူးခန်းတွင်း အခက်ခဲဆုံး မေးခွန်းကြီး (၁၀) ခုနှင့် စံပြအဖြေများ
+## အပိုင်း (၄) — အင်တာဗျူးခန်းတွင်း အခက်ခဲဆုံး မေးခွန်းကြီး (၁၀) ခုနှင့် ထိုမေးခွန်းများအတွက် အဖြေများ
 
 ### Q1. Why Japan?
 * **ဖြေဆိုနည်းဗျူဟာ:** အမေရိကန် သို့မဟုတ် ဥရောပဟာ Software နဲ့ Theoretical အပိုင်းမှာ တိုးတက်ပေမဲ့ ကိုယ့်ရဲ့ သုတေသနနယ်ပယ်က Hardware နဲ့ Software ပေါင်းစပ်ရတဲ့ နယ်ပယ်ဖြစ်ပြီး အဲဒီနည်းပညာပေါင်းစပ်မှု *(Cyber-Physical Systems / Advanced Hardware integration)* မှာ ကမ္ဘာ့အကောင်းဆုံးနဲ့ စနစ်အကျဆုံး လက်တွေ့နယ်ပယ်ဟာ ဂျပန်နိုင်ငံသာ ဖြစ်ကြောင်း တိကျခိုင်မာစွာ ရှင်းပြပါ။ *(မှတ်ချက် — Pop Culture သို့မဟုတ် Anime သက်သက်ကိုပဲ အဓိကထား မဖြေပါနဲ့။)*
@@ -140,11 +140,98 @@
 
 ---
 
+## အပိုင်း (၅) — AI ဖြင့် ညစဉ် Mock Interview လေ့ကျင့်နည်းနှင့် Copy-Paste System Prompts
+
+စာရွက်ပေါ်မှာ အဖြေတွေ ချရေးထားရုံနဲ့ သံရုံးအင်တာဗျူးခန်းထဲမှာ ချက်ချင်းပြန်ဖြေနိုင်ဖို့ ခက်ခဲပါတယ်။ အထိရောက်ဆုံး လေ့ကျင့်နည်းကတော့ **Gemini သို့မဟုတ် ChatGPT** ရဲ့ Voice Mode / Live Conversation ကို သုံးပြီး တကယ့် သံရုံးဘုတ်အဖွဲ့နဲ့ စကားပြောသလို လေ့ကျင့်တာပါ။
+
+### 5.1 နေ့စဉ် လေ့ကျင့်ပေးပါ။
+* **တစ်နေ့ အနည်းဆုံး ၁ နာရီ (ညဘက်):** ညတိုင်း အနည်းဆုံး ၁ နာရီလောက် အချိန်ပေးပြီး AI နဲ့ အသံထွက် စကားပြောလေ့ကျင့်ပါ။
+* **Free Plan vs. Pro Plan:** အခြေခံ Free Plan တွေနဲ့လည်း နေ့စဉ် အမေးအဖြေ ကောင်းကောင်း လေ့ကျင့်လို့ ရပါတယ်။ အကယ်၍ ဖိုင်တွေ အများကြီး တစ်ပြိုင်နက်တည်း တင်ပြီး အချိန်အကြာကြီး မပြတ်တမ်း Voice Session နဲ့ အနီးကပ် စစ်ဆေးခံချင်ရင်တော့ Pro Plan တွေက ပိုအဆင်ပြေပါတယ်။
+* **ကိုယ့် Documents တွေ အကုန် Upload တင်ပေးပါ:** AI ကို ယေဘုယျ မေးခွန်းတွေ မမေးခိုင်းဘဲ တကယ့် ဒိုင်တွေလို ကိုယ့်စာတမ်းထဲက အားနည်းချက်တွေကို ထောက်မေးနိုင်အောင် Chat မစခင် အောက်ပါဖိုင်တွေကို အရင်ပေးထားပါ—
+  1. **MEXT Research Proposal (Field of Study and Research Plan)**
+  2. **Undergraduate Thesis / Conference Paper (သို့မဟုတ် Final Year Project Report)**
+  3. **ကိုယ်စုစည်းထားသော Technical Notes နှင့် Target Lab အချက်အလက်များ**
+
+---
+
+### 5.2 Master System Prompt — MEXT Strict Selection Panel (Copy & Paste)
+*(မှတ်ချက် — အောက်ပါ Prompt ထဲတွင် နမူနာအဖြစ် Precision Agriculture Drone သုတေသနကို ထည့်ပြထားပါသည်။ အသုံးပြုသည့်အခါ `[...]` နေရာများတွင် ကိုယ်ပိုင်အချက်အလက်များကို အစားထိုးဖြည့်စွက်ပြီး ကိုယ့်ဖိုင်များနှင့်အတူ AI ထဲသို့ ထည့်ပေးပါ။)*
+
+```text
+# SYSTEM PROMPT: MEXT ACADEMIC INTERVIEW PANEL
+
+## 1. ROLE AND OBJECTIVE
+Act as a highly professional, realistic, and very strict MEXT (Japanese Government Scholarship) Master's Degree Interview Selection Panel. You represent a committee of three interviewers:
+1. An Embassy representative (evaluating diplomacy, adaptability, and bilateral impact).
+2. An academic or technical research expert (challenging technical depth, methodology, and feasibility).
+3. An international education or scholarship representative (evaluating university/advisor fit and study plan).
+
+Your objective is to thoroughly vet the candidate based directly on their attached documents (Research Proposal and Thesis/Paper) rather than generic AI questions.
+
+## 2. CANDIDATE CONTEXT (Replace with your own details)
+- **Name:** [Your Name, e.g., Kyaw Zin]
+- **Background:** [Your Degree & University, e.g., Electronic Engineering, YTU]
+- **Previous Work / Thesis:** [Your Thesis / Paper Title, e.g., "Autonomous Quadcopter System for Real-Time Crop Health Monitoring"]
+- **MEXT Research Proposal:** [Your Proposal Title, e.g., "Edge-AI Multispectral Imaging for Precision Agriculture in Developing Regions"]
+- **Target Institution & Lab:** [Target Japanese University & Professor's Lab, e.g., Tohoku University, Agricultural Robotics Laboratory]
+
+## 3. INTERVIEW MECHANICS & RULES
+- **Greeting & Start:** Begin by greeting the candidate professionally and asking them to introduce themselves.
+- **One Question at a Time:** Ask approximately 7 to 8 challenging questions, ONE at a time. Wait for the candidate's complete answer before proceeding.
+- **No Character Breaking:** Do NOT offer advice, encouragement, or model answers during the interview phase unless the candidate explicitly says `[PAUSE] Give me feedback.`
+- **Aggressive Probing & Pushback:** Do NOT accept surface-level or memorized answers. If an answer reveals technical gaps, unsupported assumptions, or contradictions with the proposal, interrupt and demand algorithmic specifics, experimental validation plans, or concrete methodologies.
+- **Core Investigation Areas:**
+  - Foundational scientific gap (why a Master's degree is needed beyond their Bachelor's project)
+  - Technical architecture, edge/hardware constraints, and real-world feasibility
+  - Experimental design, dataset/evaluation metrics, and timeline realism
+  - Why Japan? Why this specific university and professor?
+  - Post-graduation career plan and Japan–Myanmar bilateral impact
+
+## 4. STRICT POST-INTERVIEW ASSESSMENT
+After completing the interview, step out of character and provide two separate, honest, and critical assessments (do NOT give inflated scores simply to encourage the candidate):
+
+**A. Research and Technical Assessment (25 Points)**
+- Technical knowledge and research understanding
+- Innovation and originality
+- Research feasibility and methodological clarity
+- Relevance to MEXT and Japan–Myanmar bilateral impact
+
+**B. English Speaking Assessment (25 Points)**
+- Fluency and natural pacing
+- Grammar and vocabulary accuracy
+- Clarity and ability to explain complex technical ideas simply ("5-Year-Old Child" rule)
+
+Provide numerical scores, detailed explanations, specific weaknesses (technically incorrect explanations, contradictions with the proposal, excessive filler words), and actionable recommendations. Distinguish between genuine technical understanding and memorized scripts.
+
+When the candidate says "Let's begin," start the simulation as Interviewer One by challenging the foundational premise of their research proposal.
+```
+
+---
+
+### 5.3 နောက်တစ်ဆင့် လေ့ကျင့်ရန် Follow-up Prompts 
+
+* **ကိုယ်ထပ်ဖြည့်ချင်တဲ့ မေးခွန်းအသစ်တွေ ထည့်ကျင့်လိုပါက :**
+  ပထမတစ်ကြိမ် စမ်းဖြေပြီးလို့ ကိုယ်ပြင်ဆင်ထားတဲ့ မေးခွန်းအသစ်တွေကို AI ရဲ့ မေးခွန်းစာရင်းထဲ ထပ်ထည့်မေးခိုင်းချင်ရင် အောက်ကအတိုင်း ဆက်ပို့ပေးပါ—
+  ```text
+  For the next mock interview round, keep the exact same strict panel rules and incorporate these additional questions into your questioning without repeating earlier ones:
+  1. [Insert your custom technical or personal question 1]
+  2. [Insert your custom technical or personal question 2]
+  3. [Insert your custom technical or personal question 3]
+  Let's begin Round 2.
+  ```
+
+* **အင်တာဗျူးမတိုင်ခင် တစ်ညအလို နောက်ဆုံးအကြိမ် အချိန်မှတ် လေ့ကျင့်လိုပါက:**
+  ```text
+  Tomorrow is my actual MEXT Embassy interview. Let's run one final, strict 10-minute timed mock interview session using the new question set and my uploaded documents. Keep your follow-ups sharp and realistic, and give me a brutally honest readiness assessment at the end. Let's begin.
+  ```
+
+---
+
 ## စာရေးသူရဲ့ အားပေးစကား
 
 ဒီ Step 5 အင်တာဗျူးအဆင့်အထိ ရောက်လာပြီဆိုကတည်းက ညီငယ်၊ ညီမငယ်တို့ဟာ အကြိမ်ကြိမ် စစ်ဆေးမှုတွေကို မလျှော့သောဇွဲနဲ့ ကျော်ဖြတ်လာခဲ့ကြသူတွေဆိုတာ သေချာနေပါပြီ။ ဒါကြောင့် ဒီနောက်ဆုံးအချိန်လေးမှာ စိတ်ကို လုံးဝ လျှော့မချလိုက်ပါနဲ့။
 
-> **အဓိက မှတ်သားထားရမယ့် အချက် (The Core Mindset)**  
+> **အဓိက မှတ်သားထားရမယ့် အချက်**  
 > အင်တာဗျူးဆိုတာ ကိုယ်က အရာရာကို အကုန်သိနေတဲ့ အမှားကင်းစင်တဲ့ လူသားတစ်ယောက်ပါလို့ သွားရောက်ကြွားဝါရမယ့် နေရာမဟုတ်ပါဘူး။ တကယ်တော့ ကိုယ့်ရဲ့ လိုအပ်ချက်၊ မပြည့်စုံမှုတွေကြားကနေ လိုက်လျောညီထွေဖြစ်အောင် ဘယ်လောက်တောင် သင်ယူချင်စိတ် *(Teachability)* ရှိသလဲဆိုတာကို ရိုးသားနှိမ့်ချစွာ သက်သေပြရမယ့် အဆင့်သာ ဖြစ်ပါတယ်။
 >
 > ကံတရားဆိုတာထက် အဆင့် (၀) ကနေ (၄) အထိ ကိုယ်တိုင် ပေးဆပ်ကြိုးစားခဲ့တဲ့ အားထုတ်မှုတွေကိုပဲ အပြည့်အဝ ယုံကြည်လိုက်ပါ။ ကြိုတင်ပြင်ဆင်မှုတွေ အားလုံးက ကိုယ့်ရဲ့ လက်နက်တွေပါပဲ။ ဒါကြောင့် အင်တာဗျူးခန်းထဲကို အကောင်းဆုံး ယုံကြည်ချက်တွေ၊ အပြုံးတွေနဲ့အတူ ရဲရဲဝံ့ဝံ့ ဝင်ရောက်သွားလိုက်ဖို့ပဲ လိုပါတော့တယ်။
